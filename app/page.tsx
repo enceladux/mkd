@@ -1,6 +1,7 @@
 "use client";
 
 import { ChangeEvent, DragEvent, FormEvent, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 
 const API_BASE = "http://127.0.0.1:8788";
 const MAX_BYTES = 50 * 1024 * 1024;
@@ -159,7 +160,7 @@ export default function Home() {
 
   return <main className="app-shell">
     <header className="topbar">
-      <a className="brand" href="#" aria-label="MarkItDown Studio home"><span className="brand-mark"><span>M</span><i>↓</i></span><span>MarkItDown <em>Studio</em></span></a>
+      <Link className="brand" href="/" aria-label="MarkItDown Studio home"><span className="brand-mark"><span>M</span><i>↓</i></span><span>MarkItDown <em>Studio</em></span></Link>
       <div className="local-pill"><span className="pulse" /> Private local workspace</div>
       <a className="github-link" href="https://github.com/microsoft/markitdown" target="_blank" rel="noreferrer"><span className="github-dot">⌘</span> View engine <span>↗</span></a>
     </header>
